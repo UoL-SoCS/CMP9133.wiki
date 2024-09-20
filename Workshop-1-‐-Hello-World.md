@@ -1,7 +1,11 @@
 # CMP9133 - Workshop 1
 
 
-#### <div align="center">    University of Lincoln</br> School of Computer Science </br> CMP9133 – Advanced Programming</br> </div>
+#### <div align="center">    University of Lincoln
+
+School of Computer Science
+
+CMP9133 – Programming Principle</div>
 
 
 ## Task1: Create a Github Account
