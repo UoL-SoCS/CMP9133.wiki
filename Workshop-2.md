@@ -47,5 +47,5 @@ Test Case:
 Input: > bank_account.exe 
 Output:
 ```
-![image](https://github.com/user-attachments/assets/27a0630a-bd90-403c-b656-7a2adb872b4d)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/6864853/353886920-27a0630a-bd90-403c-b656-7a2adb872b4d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240924%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240924T191826Z&X-Amz-Expires=300&X-Amz-Signature=d7b556fa242cb470a7879dc062255b4e727db2fb3841574cfd3e959591297d91&X-Amz-SignedHeaders=host)
 
