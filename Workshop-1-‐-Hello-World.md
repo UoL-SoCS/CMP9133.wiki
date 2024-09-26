@@ -17,7 +17,7 @@ Having said so, please fill this [form](https://forms.office.com/e/Rr7L7R4PTc) b
 
 ## Task2: Setup coding environment
 
-  1. Access the Workshop environment at the following [link](https://classroom.github.com/a/sABNxXnr).
+  1. Access the Workshop environment at the following [link](https://classroom.github.com/a/027LYRcP).
      You will be greeted by the following message, and you need to accept the assignment.
      ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/6864853/355165259-a8e5e4cd-0ed0-433f-baef-931306a6424a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240924%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240924T190931Z&X-Amz-Expires=300&X-Amz-Signature=ee3fb5514798e2f5ecfc9f92704376e4c63e442f414431ff493164ccb3da8738&X-Amz-SignedHeaders=host)
   2. After having accepted the new assignment, please open your development environment by clicking on the black button ("Open in GitHub Codespaces"))
