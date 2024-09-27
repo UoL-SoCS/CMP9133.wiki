@@ -21,7 +21,9 @@ Having said so, please fill this [form](https://forms.office.com/e/Rr7L7R4PTc) b
      You will be greeted by the following message, and you need to accept the assignment.
      ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/6864853/355165259-a8e5e4cd-0ed0-433f-baef-931306a6424a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240924%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240924T190931Z&X-Amz-Expires=300&X-Amz-Signature=ee3fb5514798e2f5ecfc9f92704376e4c63e442f414431ff493164ccb3da8738&X-Amz-SignedHeaders=host)
   2. After having accepted the new assignment, please open your development environment by clicking on the black button ("Open in GitHub Codespaces"))
-      ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/6864853/355165717-8a33c2a6-69a0-4a26-82c9-02d56dbf8e5d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240924%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240924T191021Z&X-Amz-Expires=300&X-Amz-Signature=28f20298e47effeca29108065603d003ce948ca4407be2e3396dd941b976c3ab&X-Amz-SignedHeaders=host)
+      
+![1](https://github.com/user-attachments/assets/a9e5d7e5-03f2-4ed3-9590-937b5c753fed)
+
   3. After some loading time, an instance of Visual Studio Code should be visible within your browser, similarly to what you can see in the following image
        ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/6864853/355166213-a53e5529-ed0c-46de-8ef2-1371e27fb076.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240924%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240924T191117Z&X-Amz-Expires=300&X-Amz-Signature=728dad93ffdc163a97b461d8bbea3e0bda935cbbbfa3b52e618d10c91b673c79&X-Amz-SignedHeaders=host)
   4. (Optional) If you are already familiar with VS Code and you have linked it to your GitHub account previously, you may log in to synchronise your own settings and extension.
