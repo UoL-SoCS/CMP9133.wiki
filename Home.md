@@ -1,1 +1,5 @@
 Welcome to the CMP9133 wiki!
+
+# Workshop list
+ * [Workshop 1 - Hello, world!](https://github.com/UoL-SoCS/CMP9133/wiki/W1-%E2%80%90-Hello-World)
+ * [Workshop 2 - Factorials, constructors and methods](https://github.com/UoL-SoCS/CMP9133/wiki/W2-%E2%80%90-Factorials,-constructors-and-methods)
