@@ -4,7 +4,7 @@
 #### <div align="center">    University of Lincoln</br> 
 School of Computer Science </br>
 
-CMP9133 – Advanced Programming</br> </div>
+CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
