@@ -1,10 +1,16 @@
 # CMP9133 - Workshop 2
 
 
-#### <div align="center">    University of Lincoln</br> School of Computer Science </br> CMP9133 – Advanced Programming</br> </div>
+#### <div align="center">    University of Lincoln</br> 
+School of Computer Science </br>
 
+CMP9133 – Advanced Programming</br> </div>
 
-## Task1
+## Landing page
+
+Join the second workshop at the dedicated [LINK](https://classroom.github.com/a/2wpQjrma) 💻
+
+## Task1 🔢
 Modify the `factorial.hpp` file for computing the factorial of a given number.
 This task will introduce you to basic control structures (loops) and basic mathematical operations in C++.
 
@@ -22,7 +28,7 @@ Mathematically, the factorial of a number n is n!, which is given by either
     2. n! = n x (n-1)!
 ```
 
-## Task2
+## Task2 🏦
 
 Modify the file `bank_account.hpp` that defines a simple bank account class. The class should have the following properties and methods:
     
