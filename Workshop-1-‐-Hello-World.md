@@ -5,7 +5,7 @@
 
 School of Computer Science
 
-CMP9133 – Programming Principle</div>
+CMP9133 – Programming Principles</div>
 
 
 ## Task1: Create a Github Account
