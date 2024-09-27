@@ -1,25 +1,22 @@
 # CMP9133 - Workshop 2
 
 
-
-#### <div align="center">    University of Lincoln
-
-School of Computer Science
-
-CMP9133 – Programming Principle</div>
+#### <div align="center">    University of Lincoln</br> School of Computer Science </br> CMP9133 – Advanced Programming</br> </div>
 
 
 ## Task1
-Create a C++ Console App Project, with only a main function for computing the factorial of a given number read from standard input. 
-This task will introduce you to basic control structures (loops), user input, and basic mathematical operations in C++.
+Modify the `factorial.hpp` file for computing the factorial of a given number.
+This task will introduce you to basic control structures (loops) and basic mathematical operations in C++.
 
-```
+Hint: the factorial for negative numbers is not defined, so you will need to raise an ìnvalid_argument`exception in that case. Go look online how to do that 😉
+
+```text
 Test Case:
 
-Input: > task1.exe 5
+Input: 5
 Output: 120
 
-Mathematically, the factorial of a number, n is n!, which is given by either
+Mathematically, the factorial of a number n is n!, which is given by either
 
     1. n! = 1 x 2 x 3 x … x (n-2) x (n-1) x n
     2. n! = n x (n-1)!
@@ -27,7 +24,7 @@ Mathematically, the factorial of a number, n is n!, which is given by either
 
 ## Task2
 
-Create a C++ program that defines a simple bank account class. The class should have the following properties and methods:
+Modify the file `bank_account.hpp` that defines a simple bank account class. The class should have the following properties and methods:
     
 1. Properties:
     - Account Number
