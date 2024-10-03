@@ -14,7 +14,7 @@ Join the second workshop at the dedicated [LINK](https://classroom.github.com/a/
 Modify the `factorial.hpp` file for computing the factorial of a given number.
 This task will introduce you to basic control structures (loops) and basic mathematical operations in C++.
 
-Hint: the factorial for negative numbers is not defined, so you will need to raise an ìnvalid_argument`exception in that case. Go look online how to do that 😉
+Hint: the factorial for negative numbers is not defined, so you will need to raise an `invalid_argument` exception in that case. Go look online how to do that 😉
 
 ```text
 Test Case:
