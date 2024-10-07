@@ -8,9 +8,9 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the second workshop at the dedicated [LINK - it will be released]() 💻
+Join the third workshop (the first assessed) at the dedicated [LINK - it will be released]() 💻
 
-## Task (assessed)
+## Task (*assessed*)
 
 This task will help you practice working with arrays, variables, built-in data types, and control structures in C++. Moreover, it assesses the definition of a class, object instantiation, and how to manage data using objects.
 
