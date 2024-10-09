@@ -32,7 +32,7 @@ You are tasked with writing a C++ program to analyse the scores of a class of st
     - The number of students who scored below the average. 
 
 
-NB: don't worry about instantiating and initialising objects of class Student, that is done within the test script as in the following image. Please do not create a `main() function in the file you are supposed to edit.
+NB: You don't need to worry about instantiating and initialising objects of class Student, that is done within the test script as in the following image. Please do not create a `main()` function in the file you should edit.
 ![373594543-07129e01-8c48-4946-ab19-f9a892755022](https://github.com/user-attachments/assets/be6553d6-46d9-4863-b255-564c22752c95)
 
 
