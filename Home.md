@@ -4,3 +4,4 @@ Welcome to the CMP9133 wiki!
  * [Workshop 1 - Hello, world!](https://github.com/UoL-SoCS/CMP9133/wiki/W1-%E2%80%90-Hello-World)
  * [Workshop 2 - Factorials, constructors and methods](https://github.com/UoL-SoCS/CMP9133/wiki/W2-%E2%80%90-Factorials,-constructors-and-methods)
  * [Workshop 3 - Arrays and Control structures](https://github.com/UoL-SoCS/CMP9133/wiki/W3-%E2%80%90-Arrays-and-Control-structures)
+ * [Workshop 4 - Pointers](https://github.com/UoL-SoCS/CMP9133/wiki/W4-%E2%80%90-Pointers)
