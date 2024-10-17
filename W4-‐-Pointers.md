@@ -65,4 +65,5 @@ You are required to implement a program that manages a dynamic array of integers
     - `void insert(int value)`: Adds the given value to the end of the array - NB: pay attention if `size > capacity` and allocate more space
     - `bool remove(int value)`: Removes the first occurrence of the given value from the array.
     - `void display()`: Displays the elements of the array.
+
 Note: Make sure to handle memory allocation, deallocation, and dynamic array resizing correctly in your `DynamicArray` class.
