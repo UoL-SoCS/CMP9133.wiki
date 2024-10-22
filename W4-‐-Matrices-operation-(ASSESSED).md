@@ -28,7 +28,8 @@ You are tasked with writing a C++ program that performs basic matrix operations,
 
 Test case:
 
-![image](https://github.com/user-attachments/assets/2b3ddaf9-a834-449a-b297-f2dc5d3808a0)
+![2b3ddaf9-a834-449a-b297-f2dc5d3808a0](https://github.com/user-attachments/assets/0d0e80ed-6de4-462b-82ba-9cf53d103b7c)
+
 
 Make sure to handle memory allocation, deallocation, and matrix operations correctly in your program.
 This assessment will help assess your understanding of memory management, pointers, and matrix operations in C++.
