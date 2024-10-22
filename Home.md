@@ -5,3 +5,4 @@ Welcome to the CMP9133 wiki!
  * [Workshop 2 - Factorials, constructors and methods](https://github.com/UoL-SoCS/CMP9133/wiki/W2-%E2%80%90-Factorials,-constructors-and-methods)
  * [Workshop 3 - Arrays and Control structures](https://github.com/UoL-SoCS/CMP9133/wiki/W3-%E2%80%90-Arrays-and-Control-structures)
  * [Workshop 4 - Pointers](https://github.com/UoL-SoCS/CMP9133/wiki/W4-%E2%80%90-Pointers)
+ * [Workshop 5 - Matrices operation](https://github.com/UoL-SoCS/CMP9133/wiki/W5-%E2%80%90-Matrices-operation-(ASSESSED))
