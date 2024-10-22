@@ -13,6 +13,7 @@ Join the fifth workshop (the second assessed) at the dedicated [LINK](https://cl
 ## Task (*assessed*) 
 
 You are tasked with writing a C++ program that performs basic matrix operations, including addition and multiplication. Your program should demonstrate your understanding of dynamic memory allocation, pointer arithmetic, and matrix manipulation.
+
 **Instructions:**
 1. Define a class named `Matrix` with the following private attributes:
     - An integer pointer named `data` to store the matrix data as a 2D array.
