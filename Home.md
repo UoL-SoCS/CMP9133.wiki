@@ -3,6 +3,6 @@ Welcome to the CMP9133 wiki!
 # Workshop list
  * [Workshop 1 - Hello, world!](https://github.com/UoL-SoCS/CMP9133/wiki/W1-%E2%80%90-Hello-World)
  * [Workshop 2 - Factorials, constructors and methods](https://github.com/UoL-SoCS/CMP9133/wiki/W2-%E2%80%90-Factorials,-constructors-and-methods)
- * [Workshop 3 - Arrays and Control structures (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/W3-%E2%80%90-Arrays-and-Control-structures)
+ * [Workshop 3 - Arrays and Control structures (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/W3-%E2%80%90-Arrays-and-Control-structures-(ASSESSED))
  * [Workshop 4 - Pointers](https://github.com/UoL-SoCS/CMP9133/wiki/W4-%E2%80%90-Pointers)
  * [Workshop 5 - Matrices operation (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/W5-%E2%80%90-Matrices-operation-(ASSESSED))
