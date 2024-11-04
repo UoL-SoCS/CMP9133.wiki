@@ -18,7 +18,8 @@ You are tasked with writing a C++ program that demonstrates the use of reference
 
 1. Implement a function named swapValues that takes two integer references as parameters and swaps their values.
 
-![image](https://github.com/user-attachments/assets/6496e51b-d648-4c8f-9fbc-7806a53f29bc)
+![swap](https://github.com/user-attachments/assets/a2d63896-fed4-44cc-a68b-ae464ffbc372)
+
 
 ## Task2: Inventory
 
@@ -35,7 +36,8 @@ Here’s a more advanced task using references in a way that emphasizes their ut
 
 By using references, the program should modify items directly in the inventory without copying them, which is crucial for large collections.
 
-![image.png](https://github.com/UoL-SoCS/cmp9133-w6/raw/solution/image.png)
+![inventory](https://github.com/user-attachments/assets/45cc2f85-4a0d-45a8-b9b8-eff65d0686e6)
+
 
 ## Task3: Function Overloading
 
@@ -48,4 +50,4 @@ You are tasked with creating a C++ program that demonstrates function overloadin
     - `double calculate(double a, double b)`: This version should return the product of two double-precision floating-point numbers.
     - `int calculate(int a, int b, int c)`: This version should return the result of subtracting c from the product of a and b.
 
-![image](https://github.com/user-attachments/assets/9ff6d5a5-d5ad-41d8-b8a6-1abaf0d1c380)
+![overloading](https://github.com/user-attachments/assets/fd07343d-b036-4c8a-8f51-365dcd122452)
