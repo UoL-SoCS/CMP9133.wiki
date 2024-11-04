@@ -21,7 +21,7 @@ You are tasked with writing a C++ program that demonstrates the use of reference
 ![swap](https://github.com/user-attachments/assets/a2d63896-fed4-44cc-a68b-ae464ffbc372)
 
 
-## Task2: Inventory
+## Task 2: Inventory
 
 Here’s a more advanced task using references in a way that emphasizes their utility in modifying complex data structures. This example involves a simple inventory system with an `Item` class and an `Inventory` class to manage a collection of items. The task will highlight the use of references to access and modify objects directly within a container (e.g., a vector of `Item` objects).
 
@@ -39,7 +39,7 @@ By using references, the program should modify items directly in the inventory w
 ![inventory](https://github.com/user-attachments/assets/45cc2f85-4a0d-45a8-b9b8-eff65d0686e6)
 
 
-## Task3: Function Overloading
+## Task 3: Function Overloading
 
 You are tasked with creating a C++ program that demonstrates function overloading. Your program should define multiple overloaded functions with the same name but different parameter types. Each overloaded function should perform a specific mathematical operation based on the input types.
 
