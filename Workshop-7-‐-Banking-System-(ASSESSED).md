@@ -49,4 +49,4 @@ You are tasked with creating a banking system using C++ classes. Your goal is to
 
 Note: Ensure that the private attributes of the classes are encapsulated and accessed using the appropriate getter methods. Use appropriate access modifiers to enforce encapsulation. Demonstrate the relationship between customers and their associated accounts. You can use the skeletonised script banking_system.cpp that you find on blackboard to solve this task.
 
-![image](https://github.com/user-attachments/assets/48e497e8-5291-4139-b1d8-568f07f7bcd3)
+![355116424-48e497e8-5291-4139-b1d8-568f07f7bcd3](https://github.com/user-attachments/assets/77ce5c70-472c-4473-86a5-df1589674c05)
