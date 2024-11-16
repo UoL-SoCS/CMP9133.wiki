@@ -1,7 +1,14 @@
 # CMP9133 - Workshop 8
 
 
-#### <div align="center">    University of Lincoln</br> School of Computer Science </br> CMP9133 – Advanced Programming</br> </div>
+#### <div align="center">    University of Lincoln</br>
+School of Engineering and Physical Sciences</br> 
+
+CMP9133 – Programming Principles</br> </div>
+
+## Landing page
+
+Join workshop 8 at the dedicated [LINK](https://classroom.github.com/a/Xz2_mKHV) 💻
 
 
 ## Task 1: Implement a Geometric Shapes Hierarchy
