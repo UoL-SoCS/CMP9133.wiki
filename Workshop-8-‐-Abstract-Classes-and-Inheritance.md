@@ -42,7 +42,7 @@ You are tasked with creating a hierarchy of geometric shapes using abstract clas
       - Prompt the user for the required dimensions to create each shape.
       - Calculate and display the area and information for each shape using polymorphism (via the base class pointers).
 
-![image](https://github.com/user-attachments/assets/237fa00a-4564-4e53-a9bb-e44e83a76b3b)
+![355127686-237fa00a-4564-4e53-a9bb-e44e83a76b3b](https://github.com/user-attachments/assets/1bbba98e-a2f9-4b9f-907b-f29a98eb802e)
 
 Note:
     
