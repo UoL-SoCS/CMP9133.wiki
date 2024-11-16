@@ -8,4 +8,4 @@ Welcome to the CMP9133 wiki!
  * [Workshop 5 - Matrices operation (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/W5-%E2%80%90-Matrices-operation-(ASSESSED))
  * [Workshop 6 - References and Overloading](https://github.com/UoL-SoCS/CMP9133/wiki/W6-%E2%80%90-References-and-Overloading)
  * [Workshop 7 - Banking System (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-7-%E2%80%90-Banking-System-(ASSESSED))
-* [Workshop 8 - Abstract Classes and Inheritance](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-7-%E2%80%90-Banking-System-(ASSESSED))
+* [Workshop 8 - Abstract Classes and Inheritance](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-8-%E2%80%90-Abstract-Classes-and-Inheritance)
