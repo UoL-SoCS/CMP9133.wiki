@@ -36,11 +36,6 @@ You are tasked with creating a hierarchy of geometric shapes using abstract clas
          - Constructor that takes the base and height as parameters.
          - `double calculateArea()` to calculate the area of the triangle.
          - `void display()` to display the triangle's information.
-  4. In the main function:
-
-      - Create instances of each shape (circle, rectangle, triangle).
-      - Prompt the user for the required dimensions to create each shape.
-      - Calculate and display the area and information for each shape using polymorphism (via the base class pointers).
 
 ![355127686-237fa00a-4564-4e53-a9bb-e44e83a76b3b](https://github.com/user-attachments/assets/1bbba98e-a2f9-4b9f-907b-f29a98eb802e)
 
