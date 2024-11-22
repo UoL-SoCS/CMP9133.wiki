@@ -40,5 +40,4 @@ Design a University Management System that models the hierarchy of students, fac
      - `std::string staffId `
      Implement public member functions for getting and setting the staff ID.
   
-
-![image](https://github.com/user-attachments/assets/05c3ed4c-278e-4720-8d30-f5c6ae9eeb47)
+![355129219-05c3ed4c-278e-4720-8d30-f5c6ae9eeb47](https://github.com/user-attachments/assets/a3b1de03-0cf4-4508-8ad9-db76de22b0c2)
