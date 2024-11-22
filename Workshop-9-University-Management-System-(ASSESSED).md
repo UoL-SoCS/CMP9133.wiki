@@ -1,7 +1,14 @@
 # CMP9133 - Workshop 9
 
 
-#### <div align="center">    University of Lincoln</br> School of Computer Science </br> CMP9133 – Programming Principles</br> </div>
+#### <div align="center">    University of Lincoln</br>
+School of Engineering and Physical Sciences</br> 
+
+CMP9133 – Programming Principles</br> </div>
+
+## Landing page
+
+Join workshop 8 at the dedicated [LINK]() 💻
 
 
 ## Task (Assessed): University Management System
