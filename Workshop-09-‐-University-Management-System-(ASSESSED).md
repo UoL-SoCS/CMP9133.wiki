@@ -27,17 +27,20 @@ Design a University Management System that models the hierarchy of students, fac
 
      - `std::string studentId `
      - `double gpa` 
+     
      Implement public member functions for getting and setting the student ID and GPA.
   
   5. Derive a class Faculty from the Person class, with additional private attributes:
 
      - `std::string facultyId `
      - `std::string department `
+     
      Implement public member functions for getting and setting the faculty ID and department.
   
   7. Derive a class Staff from the Person class, with an additional private attribute:
 
      - `std::string staffId `
+     
      Implement public member functions for getting and setting the staff ID.
   
 ![355129219-05c3ed4c-278e-4720-8d30-f5c6ae9eeb47](https://github.com/user-attachments/assets/a3b1de03-0cf4-4508-8ad9-db76de22b0c2)
