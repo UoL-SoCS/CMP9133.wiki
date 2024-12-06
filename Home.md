@@ -10,3 +10,5 @@ Welcome to the CMP9133 wiki!
  * [Workshop 7 - Banking System (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-07-%E2%80%90-Banking-System-(ASSESSED))
 * [Workshop 8 - Abstract Classes and Inheritance](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-08-%E2%80%90-Abstract-Classes-and-Inheritance)
 * [Workshop 9 - University Management System (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-09-%E2%80%90-University-Management-System-(ASSESSED))
+* [Workshop 10 ‐ TCP Network Communication](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-10-%E2%80%90-TCP-Network-Communication)
+* [Workshop 11 ‐ TCP Socket ‐ Compute Statistics (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-11-%E2%80%90-TCP-Socket-%E2%80%90-Compute-Statistics-(ASSESSED))
