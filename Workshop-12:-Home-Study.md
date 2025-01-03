@@ -13,15 +13,7 @@
   3. Create multiple threads, each responsible for calculating the factorial of a subset of the number's range. 
   4. In the `calculateFactorial()` function, join the threads and collect the results.
 
-
-![image](https://github.com/user-attachments/assets/353ea7cd-68a1-4f9c-9e02-1125cd011901)
-
 ![355133098-353ea7cd-68a1-4f9c-9e02-1125cd011901](https://github.com/user-attachments/assets/55ce3b54-9cfe-4e29-a812-9692b2c65119)
-
-![355133486-8b878f1b-9fb9-4344-8596-b175a24bb033](https://github.com/user-attachments/assets/1d52b370-e121-4ed0-b290-d1e1d8755ad5)
-
-
-
 
 By implementing this task, you will gain hands-on experience in the following multi-threading concepts:
     
@@ -40,7 +32,7 @@ By implementing this task, you will gain hands-on experience in the following mu
   4. In `multiplyMatrices()`, create multiple threads, each responsible for calculating a subset of the resulting matrix. 
   5. Don't forget to join the threads and collect the results. 
 
-![image](https://github.com/user-attachments/assets/8b878f1b-9fb9-4344-8596-b175a24bb033)
+![355133486-8b878f1b-9fb9-4344-8596-b175a24bb033](https://github.com/user-attachments/assets/1d52b370-e121-4ed0-b290-d1e1d8755ad5)
 
 ## Task 3: Implement a multithreaded program to simulate a ticket booking system using mutex.
 
@@ -52,4 +44,4 @@ By implementing this task, you will gain hands-on experience in the following mu
   4. Use a mutex to synchronize access to the shared resource to avoid data races when booking a seat. 
   5. Inspect the test file to get familiar on how multiple threads get initialised in parallel to book a given number of seats.
 
-![image](https://github.com/user-attachments/assets/ef94185f-8276-4244-bc20-65ba3a4b4900)
+![355133710-ef94185f-8276-4244-bc20-65ba3a4b4900](https://github.com/user-attachments/assets/87ee5893-9485-4bda-9b23-52e7432eef32)
