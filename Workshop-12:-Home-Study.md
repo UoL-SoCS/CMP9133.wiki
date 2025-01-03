@@ -16,6 +16,13 @@
 
 ![image](https://github.com/user-attachments/assets/353ea7cd-68a1-4f9c-9e02-1125cd011901)
 
+![355133098-353ea7cd-68a1-4f9c-9e02-1125cd011901](https://github.com/user-attachments/assets/55ce3b54-9cfe-4e29-a812-9692b2c65119)
+
+![355133486-8b878f1b-9fb9-4344-8596-b175a24bb033](https://github.com/user-attachments/assets/1d52b370-e121-4ed0-b290-d1e1d8755ad5)
+
+
+
+
 By implementing this task, you will gain hands-on experience in the following multi-threading concepts:
     
   - Creating and managing threads. 
