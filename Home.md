@@ -12,3 +12,4 @@ Welcome to the CMP9133 wiki!
 * [Workshop 9 - University Management System (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-09-%E2%80%90-University-Management-System-(ASSESSED))
 * [Workshop 10 ‐ TCP Network Communication](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-10-%E2%80%90-TCP-Network-Communication)
 * [Workshop 11 ‐ TCP Socket ‐ Compute Statistics (ASSESSED)](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-11-%E2%80%90-TCP-Socket-%E2%80%90-Compute-Statistics-(ASSESSED))
+* [Workshop 12 ‐ Home Study](https://github.com/UoL-SoCS/CMP9133/wiki/Workshop-12:-Home-Study)
