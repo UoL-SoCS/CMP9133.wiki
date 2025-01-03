@@ -1,8 +1,13 @@
 # CMP9133 - Workshop 12
 
+#### <div align="center">    University of Lincoln</br>
+School of Engineering and Physical Sciences</br> 
 
-#### <div align="center">    University of Lincoln</br> School of Computer Science </br> CMP9133 – Programming Principles</br> </div>
+CMP9133 – Programming Principles</br> </div>
 
+## Landing page
+
+Join workshop 11 at the dedicated [LINK]() 💻
 
 ## Task 1: Implement a multi-threaded program to calculate the factorial of a given number.
 
