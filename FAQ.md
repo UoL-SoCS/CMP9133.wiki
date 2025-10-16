@@ -42,9 +42,9 @@ Please follow the following instructions suggested by the git output
 As such, please copy the following three lines into your terminal and execute them. Do another synch and push after that.
     
     git config pull.rebase false 
-    git config pull.rebase true  
-    git config pull.ff only
+    #git config pull.rebase true  
+    #git config pull.ff only
     git pull 
-    git rebase
+    #git rebase
     git push
          
