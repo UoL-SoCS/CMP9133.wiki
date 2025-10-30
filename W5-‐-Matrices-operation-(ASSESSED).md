@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the fifth workshop (the second assessed) at the dedicated [LINK](https://classroom.github.com/a/8Z_iUlMx) 💻
+Join the fifth workshop (the second assessed) at the dedicated [LINK](https://classroom.github.com/a/euQLEo4c) 💻
 
 ## Task (*assessed*) 
 
