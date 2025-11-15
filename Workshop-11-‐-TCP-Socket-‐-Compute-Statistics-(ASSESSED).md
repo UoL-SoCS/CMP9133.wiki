@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 11 at the dedicated [LINK](https://classroom.github.com/a/qgLtngQz) 💻
+Join workshop 11 at the dedicated [LINK](#) 💻
 
 ## Task (assessed): TCP Socket - Compute Statistics on Number List
     
