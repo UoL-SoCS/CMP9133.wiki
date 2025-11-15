@@ -7,7 +7,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 11 at the dedicated [LINK](https://classroom.github.com/a/7HMfQZ0L) 💻
+Join workshop 11 at the dedicated [LINK](#) 💻
 
 ## Task (assessed): Implement a program to process a large dataset concurrently using multiple threads and a shared resource, and then merge the results.
 
