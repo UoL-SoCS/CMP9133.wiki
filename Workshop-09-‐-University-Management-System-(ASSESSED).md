@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 9 at the dedicated [LINK](#) 💻
+Join workshop 9 at the dedicated [LINK](https://classroom.github.com/a/ahLn9oVM) 💻
 
 
 ## Task (Assessed): University Management System
