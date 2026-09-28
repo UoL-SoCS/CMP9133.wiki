@@ -16,7 +16,7 @@ Having said so, please fill this [form](https://forms.office.com/e/Rr7L7R4PTc) b
 
 ## Task2: Setup coding environment
 
-  1. Access the Workshop environment at the following [link](https://classroom.github.com/a/sABNxXnr).
+  1. Access the Workshop environment at the following [link](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w1-hello-world/accept).
      You will be greeted by the following message, and you need to accept the assignment.
        ![image](https://github.com/user-attachments/assets/69b7b791-f69c-4a74-a0dd-76b63366a51e)
 
