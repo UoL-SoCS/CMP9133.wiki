@@ -15,10 +15,10 @@ Having said so, please fill this [form](https://forms.office.com/e/Rr7L7R4PTc) b
 
   1. Access the Workshop environment at the following [link](https://classroom.github.com/a/sABNxXnr).
      You will be greeted by the following message, and you need to accept the assignment.
-     <img width="1212" height="886" alt="image" src="https://github.com/user-attachments/assets/69b7b791-f69c-4a74-a0dd-76b63366a51e" />
+       ![image](https://github.com/user-attachments/assets/69b7b791-f69c-4a74-a0dd-76b63366a51e)
 
   2. After having accepted the new assignment, please open your repository, click on the green `<> Code` button, on the `Codespaces` tab and `Create codespaces on master` green button
-    <img width="1251" height="1053" alt="image" src="https://github.com/user-attachments/assets/243b428a-59d1-41e4-86c2-641fabeac1a7" />
+      ![image](https://github.com/user-attachments/assets/243b428a-59d1-41e4-86c2-641fabeac1a7)
 
   3. After some loading time, an instance of Visual Studio Code should be visible within your browser, similarly to what you can see in the following image
        ![image](https://github.com/user-attachments/assets/a53e5529-ed0c-46de-8ef2-1371e27fb076)
@@ -63,7 +63,7 @@ As the first task for this module, you need to implement a very simple script th
       ![image](https://github.com/user-attachments/assets/d03813dd-8b18-44d9-8a1b-8001f3f942b9)
 
   6. You can now check on your repository page if you actually passed the test run in the cloud and auto-graded. You should access the `Pull Request` tab, and then open the only one present there, which should be called `Feebback #1`. Here, you will see a list of all the committs made (by you) on this repository, and the results of the Github actions used for testing your code. Look for a green tick next to your last commit. If it's there, it means all has been successful. Differently, if there is a red cross, you can further inspect the cause of error and try to fix it into your code, after looking at the compilation logs.
-      <img width="1037" height="1237" alt="image" src="https://github.com/user-attachments/assets/21bcc9db-018e-4a63-8fa9-197f2ae6c735" />
+      ![image](https://github.com/user-attachments/assets/21bcc9db-018e-4a63-8fa9-197f2ae6c735)
 
 
 
