@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the second workshop at the dedicated [LINK](https://classroom.github.com/a/g6Yq1XP-) 💻
+Join the second workshop at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w2-factorials-constructors-and-methods/accept) 💻
 
 ## Task1 🔢
 Modify the `factorial.hpp` file for computing the factorial of a given number.
