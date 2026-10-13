@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the third workshop (the first assessed) at the dedicated [LINK](https://classroom.github.com/a/tYr39m78) 💻
+Join the third workshop (the first assessed) at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w3-arrays-and-control-structures-assessed/accept) 💻
 
 ## Task (*assessed*)
 
