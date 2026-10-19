@@ -9,7 +9,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the fourth workshop at the dedicated [LINK](https://classroom.github.com/a/P4Sj3ELJ) 💻
+Join the fourth workshop at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w4-pointers/accept) 💻
 
 
 ## Task 1 
