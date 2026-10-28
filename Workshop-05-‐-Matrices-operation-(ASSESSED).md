@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join the fifth workshop (the second assessed) at the dedicated [LINK](https://classroom.github.com/a/euQLEo4c) 💻
+Join the fifth workshop (the second assessed) at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w5-matrices-operation-assessed/accept) 💻
 
 ## Task (*assessed*) 
 
