@@ -43,6 +43,7 @@ A + B = [a\_{ij}]\_{mxn} + [b\_{ij}]\_{mxn} = [a\_{ij} + b\_{ij}]\_{mxn}
 $$
 
 Note2: The addition between two matrices is allowed only if they have the same size.
+
 Note3: Consider matrix $A$ which is $a × b$ matrix and matrix $B$, which is a $b × c$ matrix. Then, matrix $C = AB$ is defined as the $A × B$ matrix. An element in matrix $C$, $C_{xy}$ is defined as:
 
 
