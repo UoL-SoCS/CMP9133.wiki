@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 7 at the dedicated [LINK](https://classroom.github.com/a/iuSL-oSf) 💻
+Join workshop 7 at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w7-banking-system-assessed/accept) 💻
 
 ## Task (Assessed)
 
