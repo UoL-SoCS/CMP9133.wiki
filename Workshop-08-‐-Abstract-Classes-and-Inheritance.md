@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 8 at the dedicated [LINK](https://classroom.github.com/a/njra5ous) 💻
+Join workshop 8 at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w8-abstract-classes-and-inheritance/accept) 💻
 
 
 ## Task 1: Implement a Geometric Shapes Hierarchy
