@@ -8,7 +8,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 9 at the dedicated [LINK](https://classroom.github.com/a/ahLn9oVM) 💻
+Join workshop 9 at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w9-university-management-system-assessed/accept) 💻
 
 
 ## Task (Assessed): University Management System
