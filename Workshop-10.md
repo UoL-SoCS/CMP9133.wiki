@@ -1,4 +1,4 @@
-# CMP9133 - Workshop 12
+# CMP9133 - Workshop 10
 
 #### <div align="center">    University of Lincoln</br>
 School of Engineering and Physical Sciences</br> 
@@ -7,7 +7,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 11 at the dedicated [LINK](https://classroom.github.com/a/9kEwI7jO) 💻
+Join workshop 10 at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w10-multi-threading/accept) 💻
 
 ## Task 1: Implement a multi-threaded program to calculate the factorial of a given number.
 
