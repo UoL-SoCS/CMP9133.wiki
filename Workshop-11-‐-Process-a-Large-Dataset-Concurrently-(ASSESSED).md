@@ -7,7 +7,7 @@ CMP9133 – Programming Principles</br> </div>
 
 ## Landing page
 
-Join workshop 11 at the dedicated [LINK](https://classroom.github.com/a/Yo7cOpXn) 💻
+Join workshop 11 at the dedicated [LINK](https://classroom50.org/UoL-SoCS/cmp9133-2627-sema/assignments/w11-process-a-large-dataset-concurrently-a/accept) 💻
 
 ## Task (assessed): Implement a program to process a large dataset concurrently using multiple threads and a shared resource, and then merge the results.
 
